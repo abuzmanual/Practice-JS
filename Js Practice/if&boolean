@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+
+   <script>
+
+    let jonny = 21;
+    let cocktail = false;
+
+    //change the age so he can drink
+
+    //okay we using if statements
+
+    if (jonny >= 21) document.write("you can drink!")
+        else cocktail = true;
+        document.write("&#x1F379");
+
+    if (jonny < 21) document.write("you cant drink haha baby")
+
+    //okay now we using boolen statement
+
+
+
+   </script>
+
+</html>
+
+
+
