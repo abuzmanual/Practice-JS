@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <h1> Haii my site </h1>
+    <p> Matt has a shop for cookies and he wants to sell his cookies for 5 bucks a pop. He also want to sell drinks for 2 bucks</p>
+    <br>
+    <h1>Customers</h1>
+    <p>Kat has purchesed 2 cookies and 3 drinks how much cash does she spent</p>
+    <br>
+
+    <h2>Matt has this much cash</h2>
+
+    <script>
+        let cookies = 5
+        let drink = 2
+    
+        document.write((cookies * 2) + (drink * 3))
+
+        let kat = (cookies * 2) + (drink * 3)
+
+    </script>
+
+    <p>Turns out that Kat loves matts cookies so much she tells her rich asf dad to buy them for his comany</p>
+    <h2>Matt now has this much in cash</h2>
+
+    <script>
+        let dad = ((cookies ** 10) + (drink ** 5))
+
+        document.write(kat + dad)
+
+        let savings = kat + dad
+
+    </script>
+
+    <p> Matt is now a millionare who hoo! but matt cheated on his wife Emma and didnt get a prenup and took 50% of his makings</p>
+
+    <br>
+    <p> this is how much he has now</p>
+
+    <script>
+        let emma = savings / 2
+        document.write(emma)
+    </script>
+
+
+</html>
