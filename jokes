@@ -1,0 +1,29 @@
+<h1> heh.. my first website </h1>
+<p> This is a paragraph</p>
+
+<!-- Okay So we gonna make jokes know lol-->
+
+<p id="joke1"></p>
+<p id="answerforjoke"></p>
+
+<br>
+
+<button style="color: blue;" type="button" onclick="sayjoke()">Press For A Joke</button>
+<button style="color: red;" type="button" onclick="answer()">answer for joke</button>
+
+<script>
+    function sayjoke() {
+        document.getElementById("joke1").innerHTML = "why did the chicken cross the road?";
+    }
+    function answer() {
+        document.getElementById("answerforjoke").innerHTML = "to get to the other side";
+    }
+</script>
+
+
+
+
+
+
+
+
