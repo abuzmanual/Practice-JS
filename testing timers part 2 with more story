@@ -1,0 +1,55 @@
+<h1>Do you wanna know something scary?</h1>
+
+<h1 id="boo_id"></h1>
+<h2 id="demo"></h2>
+<h2 id="part3"></h2>
+<h2 id="paet4"></h2>
+
+<script>
+
+    // Part 1
+
+    setTimeout(function() {
+        mydisplay("BOO!");
+    }, 2000);
+
+    function mydisplay(text) {
+        let boo_id = document.getElementById("boo_id");
+        boo_id.innerHTML += text;
+    }
+
+    // Part 2
+
+    setTimeout(function() {
+        mydisplay("Hehe.. gotcha there");
+    }, 3000);
+
+    function mydisplay(text) {
+        let demo = document.getElementById("demo")
+        demo.innerHTML += text
+    }
+
+    // Part 3
+
+    setTimeout(function() {
+        mydisplay("..Sorry about that.. I was just playing around!");
+    },4000);
+
+    function mydisplay(text) {
+        let part3 = document.getElementById("part3")
+        part3.innerHTML += text
+    }
+
+    // Part 4
+
+    setTimeout(function() {
+        mydisplay("OKAY OKAY I am sorry dont yell at me!.. I will leave");
+    },6000);
+
+    function mydisplay(text) {
+        let paet4 = document.getElementById("paet4")
+        paet4.innerHTML += text
+    }
+
+
+</script>
